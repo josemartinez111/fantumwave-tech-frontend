@@ -1,0 +1,6 @@
+# Standalone worker package (installed with `pnpm install --ignore-workspace`).
+# allowBuilds approves the native build scripts pnpm would otherwise skip.
+allowBuilds:
+  esbuild: true
+  workerd: true
+  sharp: false

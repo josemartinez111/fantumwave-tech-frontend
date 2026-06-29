@@ -1,0 +1,31 @@
+"$schema" = "node_modules/wrangler/config-schema.json"
+# TODO: rename to "<your-project>-worker".
+name = "cloudflare-worker-template"
+main = "app/app.ts"
+compatibility_date = "2026-06-14"
+compatibility_flags = ["nodejs_compat"]
+
+[observability]
+enabled = true
+
+# --- Public, non-secret vars. Any API key is a Worker secret, not here. ---
+[vars]
+# TODO: swap localhost (Vite dev) + your production domain.
+ALLOWED_ORIGINS = ["http://localhost:5173", "https://your-domain.com"]
+# TODO: point at your upstream API (or delete if base-module has no upstream).
+BASE_API_URL = "https://api.example.com"
+
+# --- Same-domain route so the frontend hits /api/* with no CORS. ---
+# TODO: set your zone + pattern, or delete this block for a *.workers.dev URL.
+[[routes]]
+pattern = "your-domain.com/api/*"
+zone_name = "your-domain.com"
+
+# --- KV cache. Run `pm create:cache`, then paste the id below. Delete if unused. ---
+[[kv_namespaces]]
+binding = "BASE_CACHE"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+# --- Cron triggers. Wire `scheduled` in server.ts, or delete this block. ---
+[triggers]
+crons = ["0 9 * * 1"]
