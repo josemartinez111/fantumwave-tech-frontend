@@ -35,6 +35,29 @@
   --color-brand-purple: #7c3aed;
   --color-brand-orange: #f97316;
 
+  /* --- FantumWave palette (ported from React app) --- */
+  --color-cslight:         #ffffff;
+  --color-csdark:          #333333;
+  --color-snow-white:      #FBF5F3;
+  --color-reggie-orange:   #F75C02;
+  --color-hot-orange:      #F75C02;
+  --color-pink-friday:     #FF009E;
+  --color-dark-navy-blue:  #172554;
+  --color-oh-yea-blue:     #172554;
+  --color-oh-yea-blue-light: #01A7FF;
+  --color-paynes-blue:     #4F646F;
+  --color-platinum:        #DEE7E7;
+  --color-powder-blue:     #A4BFEB;
+  --color-delta-blue:      #3A405A;
+  --color-columbia-blue:   #BFD5E2;
+  --color-ghost-white:     #F0EFF4;
+  --color-great-gray:      #29323C;
+  --color-davys-gray:      #534D56;
+  --color-jet-gray:        #2A2B2E;
+  --color-gray-born:       #A6ADBB;
+  --color-war-gray:        #4C4D55;
+  --color-desperado-black: #18181B;
+
   /* --- Surface shades (light) --- */
   --color-surface-0:   #ffffff;
   --color-surface-50:  #f8fafc;
@@ -50,6 +73,9 @@
   --shadow-glow-blue:   0 0 24px 4px rgba(59, 130, 246, 0.35);
   --shadow-glow-teal:   0 0 24px 4px rgba(20, 184, 166, 0.35);
   --shadow-glow-pink:   0 0 24px 4px rgba(236, 72, 153, 0.35);
+
+  /* --- FantumWave legacy shadow (ported from React app) --- */
+  --shadow-thick: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
 }
 
 /* ∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞ */
@@ -68,6 +94,15 @@
 /* ∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞ */
 /* Custom utilities                                              */
 /* ∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞ */
+
+/* --- Decorative blob clip (contact-us gradient deco) --- */
+@utility clip-blob {
+  clip-path: polygon(
+    74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%,
+    60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%,
+    17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%
+  );
+}
 
 /* --- Glassmorphism --- */
 @utility glass-card {

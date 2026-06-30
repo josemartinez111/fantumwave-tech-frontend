@@ -25,6 +25,14 @@ const headerStyleClasses = twMerge(
 		'dark:border-gray-800/60 dark:bg-gray-950/80',
 	),
 );
+
+const navLinkStyleClasses = twMerge(
+	clsx(
+		'rounded-md px-3 py-2 text-sm font-semibold text-gray-700',
+		'transition-colors hover:text-pink-friday',
+		'dark:text-gray-200 dark:hover:text-pink-friday',
+	),
+);
 // ∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞
 </script>
 
@@ -35,6 +43,19 @@ const headerStyleClasses = twMerge(
 		>
 			<!-- --- Brand (left) --- -->
 			<NavBrand />
+
+			<!-- --- Desktop nav links: inline at laptop+ --- -->
+			<nav class="hidden items-center gap-1 laptop:flex">
+				<RouterLink
+					v-for="link in navLinks"
+					:key="link.path"
+					:to="link.path"
+					:class="navLinkStyleClasses"
+					exact-active-class="text-pink-friday! dark:text-pink-friday!"
+				>
+					{{ link.label }}
+				</RouterLink>
+			</nav>
 
 			<!-- --- Actions (right) --- -->
 			<div class="flex items-center gap-3">

@@ -13,6 +13,17 @@
 
 ---
 
+## 🚧 TEMPORARY PORT REFERENCES (REMOVE WHEN DONE)
+
+> ⏳ **These are scratch references for the React → Vue port. Delete this entire section once the port is complete.**
+
+- **Legacy React app (source of truth for the port):**
+  `/Users/josemartinez/Desktop/Business Fantum Wave Software/FantumWaveTech/ReactApp_FantumWaveTechApp`
+- **Structure reference (this template already covers ~90%; use only for the remaining structural decisions):**
+  `/Users/josemartinez/Desktop/Business Fantum Wave Software/FantumWaveTech/FWTFullApps/FlipEffectEntireApp/flip-effect-frontend`
+
+---
+
 ## 🎯 What This Is
 
 Shared briefing for AI coding agents. Summarizes architecture, workflow expectations, and coding conventions. Ensures every session respects contributor preferences and production constraints.

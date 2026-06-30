@@ -4,6 +4,25 @@
 // --- page-components are imported directly in their pages ---
 // ∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞
 
+/* Pages: components */
+// ∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞
+// home components->pages
+// ∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞
+export { default as HeroSection } from './pages/home/hero-section/HeroSection.vue';
+export { default as SoftwareLogosSection } from './pages/home/software-logos-section/SoftwareLogosSection.vue';
+export { default as FeatureShowcaseSection } from './pages/home/feature-showcase-section/FeatureShowcaseSection.vue';
+// ∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞
+// pricing components->pages
+// ∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞
+export { default as PricingSection } from './pages/pricing/pricing-section/PricingSection.vue';
+export { default as WebIOSPricingSection } from './pages/pricing/web-ios-pricing-section/WebIOSPricingSection.vue';
+// ∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞
+// contact-us components->pages
+// ∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞
+export { default as ContactTopSection } from './pages/contact-us/top-section/ContactTopSection.vue';
+export { default as ContactFormSection } from './pages/contact-us/form-section/ContactFormSection.vue';
+// ∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞
+
 /* Shared: components */
 // ∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞
 // navbar components->shared

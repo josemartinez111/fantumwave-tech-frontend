@@ -8,7 +8,7 @@ import RootLayout from '../pages/layouts/RootLayout.vue';
 const routes: Readonly<Array<RouteRecordRaw>> = [
 	{
 		path: '/',
-		// Any page that does not need a layout disregard & do not add this component
+		// --- Routes nested here inherit the shared app shell: navbar, footer, layout ---
 		component: RootLayout,
 		children: [
 			{
@@ -16,7 +16,33 @@ const routes: Readonly<Array<RouteRecordRaw>> = [
 				name: 'home',
 				component: () => import('../pages/home/home.page.vue'),
 			},
+			{
+				path: 'pricing',
+				name: 'pricing',
+				component: () => import('../pages/pricing/pricing.page.vue'),
+			},
+			{
+				path: 'contact',
+				name: 'contact',
+				component: () => import('../pages/contact-us/contact-us.page.vue'),
+			},
+			{
+				path: 'auth/login-complete',
+				name: 'login-complete',
+				component: () => import('../pages/auth/login-complete.page.vue'),
+			},
 		],
+	},
+	// --- No-layout routes: rendered standalone without navbar/footer ---
+	{
+		path: '/health-check',
+		name: 'health-check',
+		component: () => import('../pages/health-check/health-check.page.vue'),
+	},
+	{
+		path: '/:pathMatch(.*)*',
+		name: 'not-found',
+		component: () => import('../pages/not-found/not-found.page.vue'),
 	},
 ] as const;
 // ∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞∞
